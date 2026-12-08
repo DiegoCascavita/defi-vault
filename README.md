@@ -1,4 +1,4 @@
-# Cascade Vault
+﻿# Cascade Vault
 
 ERC-4626 tokenized share vault with a pluggable strategy stub, configurable withdrawal fee, and **EIP-2612 Permit / EIP-712** (gasless share approvals + `depositWithPermit` on permit-capable underlying). Foundry coverage: **unit + fuzz + invariant**.
 
@@ -8,7 +8,7 @@ Repo: [github.com/DiegoCascavita/defi-vault](https://github.com/DiegoCascavita/d
 
 [![Cascade demo](./media/demo-poster.jpg)](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
-Cascade product walkthrough (English slides + narration). Click the preview to open the full .mp4 (GitHub Release asset — not committed to this repo).
+Updated Cascade product walkthrough (English demo). Click the preview to open the full .mp4 (GitHub Release asset — not committed to this repo).
 
 
 ---
