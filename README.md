@@ -4,6 +4,14 @@ ERC-4626 tokenized share vault with a pluggable strategy stub, configurable with
 
 Repo: [github.com/DiegoCascavita/defi-vault](https://github.com/DiegoCascavita/defi-vault)
 
+## Demo
+
+Cascade product walkthrough (English slides + narration). Hosted as a GitHub Release asset — not committed to this repo.
+
+<video src="https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4" controls width="100%"></video>
+
+[Download / Watch .mp4](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
+
 ---
 
 ## Cascade Suite
